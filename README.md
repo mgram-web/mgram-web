@@ -36,6 +36,12 @@ gate.setup(dp)               # задания спонсоров перед от
 await gate.show_ad(message)  # показ рекламы после полезного ответа
 ```
 
+| | |
+|---|---|
+| Python | `pip install mgram-sdk` &nbsp;·&nbsp; [PyPI](https://pypi.org/project/mgram-sdk/) &nbsp;·&nbsp; [код](https://github.com/mgram-web/mgram-sdk) |
+| JavaScript / TypeScript | `npm i mgram-sdk` &nbsp;·&nbsp; [npm](https://www.npmjs.com/package/mgram-sdk) &nbsp;·&nbsp; grammY, Telegraf |
+| ИИ-ассистенты | `https://mcp.mgram.biz/mcp` &nbsp;·&nbsp; [MCP-сервер](https://github.com/mgram-web/mgram-sdk/tree/main/mcp) |
+
 | Язык | Шаблон бота |
 |---|---|
 | Русский | [monetizaciya-telegram-bota](https://github.com/mgram-web/monetizaciya-telegram-bota) |
