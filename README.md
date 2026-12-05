@@ -67,6 +67,17 @@ await gate.show_ad(message)  # показ рекламы после полезн
 | 🧾 **[OpenAPI](https://mgram.biz/openapi.json)** | Описание API для генераторов кода и ИИ-ассистентов |
 | 🌍 **[Примеры на Node.js](https://mgram.biz/en/developers?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=dev)** | grammY, Telegraf, Mini App |
 
+## 🌍 Шаблоны ботов на 6 языках
+
+| Язык | Репозиторий | Что внутри |
+|---|---|---|
+| 🇷🇺 Русский | [monetizaciya-telegram-bota](https://github.com/mgram-web/monetizaciya-telegram-bota) | шаблон бота aiogram 3, обязательная подписка, показы, тесты |
+| 🇬🇧 English | [telegram-bot-monetization](https://github.com/mgram-web/telegram-bot-monetization) | шаблон бота aiogram 3, обязательная подписка, показы, тесты |
+| 🇪🇸 Español | [monetizar-bot-telegram](https://github.com/mgram-web/monetizar-bot-telegram) | шаблон бота aiogram 3, обязательная подписка, показы, тесты |
+| 🇧🇷 Português | [ganhar-dinheiro-bot-telegram](https://github.com/mgram-web/ganhar-dinheiro-bot-telegram) | шаблон бота aiogram 3, обязательная подписка, показы, тесты |
+| 🇮🇩 Bahasa Indonesia | [monetisasi-bot-telegram](https://github.com/mgram-web/monetisasi-bot-telegram) | шаблон бота aiogram 3, обязательная подписка, показы, тесты |
+| 🇹🇷 Türkçe | [telegram-bot-para-kazanma](https://github.com/mgram-web/telegram-bot-para-kazanma) | шаблон бота aiogram 3, обязательная подписка, показы, тесты |
+
 ## 📊 MGRAM в цифрах
 
 <table>
@@ -82,4 +93,4 @@ await gate.show_ad(message)  # показ рекламы после полезн
 
 ## 🔗 Ссылки
 
-[Сайт](https://mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=links) · [Бот @mgram](https://t.me/mgram?start=gh_p_ru_links) · [Новости](https://t.me/mgram_channel) · [Чат](https://t.me/mgram_chat) · [Цены](https://mgram.biz/ceny-na-reklamu-v-telegram-botah?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=links) · [База знаний](https://mgram.biz/docs?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=links) · [Каталог ботов](https://mgram.biz/catalog?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=links)
+✉️ [support@mgram.biz](mailto:support@mgram.biz) · [Сайт](https://mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=links) · [Бот @mgram](https://t.me/mgram?start=gh_p_ru_links) · [Новости](https://t.me/mgram_channel) · [Чат](https://t.me/mgram_chat) · [Цены](https://mgram.biz/ceny-na-reklamu-v-telegram-botah?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=links) · [База знаний](https://mgram.biz/docs?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=links) · [Каталог ботов](https://mgram.biz/catalog?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=links)

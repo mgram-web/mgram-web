@@ -67,6 +67,17 @@ await gate.show_ad(message)  # an ad after a useful answer
 | 🧾 **[OpenAPI](https://mgram.biz/openapi.json)** | Machine-readable API for code generators and AI assistants |
 | 🌍 **[Node.js examples](https://mgram.biz/en/developers?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=dev)** | grammY, Telegraf, Mini App |
 
+## 🌍 Bot templates in 6 languages
+
+| Language | Repository | Inside |
+|---|---|---|
+| 🇷🇺 Русский | [monetizaciya-telegram-bota](https://github.com/mgram-web/monetizaciya-telegram-bota) | aiogram 3 bot template, force subscribe, Reply Ads, tests |
+| 🇬🇧 English | [telegram-bot-monetization](https://github.com/mgram-web/telegram-bot-monetization) | aiogram 3 bot template, force subscribe, Reply Ads, tests |
+| 🇪🇸 Español | [monetizar-bot-telegram](https://github.com/mgram-web/monetizar-bot-telegram) | aiogram 3 bot template, force subscribe, Reply Ads, tests |
+| 🇧🇷 Português | [ganhar-dinheiro-bot-telegram](https://github.com/mgram-web/ganhar-dinheiro-bot-telegram) | aiogram 3 bot template, force subscribe, Reply Ads, tests |
+| 🇮🇩 Bahasa Indonesia | [monetisasi-bot-telegram](https://github.com/mgram-web/monetisasi-bot-telegram) | aiogram 3 bot template, force subscribe, Reply Ads, tests |
+| 🇹🇷 Türkçe | [telegram-bot-para-kazanma](https://github.com/mgram-web/telegram-bot-para-kazanma) | aiogram 3 bot template, force subscribe, Reply Ads, tests |
+
 ## 📊 MGRAM in numbers
 
 <table>
@@ -82,4 +93,4 @@ await gate.show_ad(message)  # an ad after a useful answer
 
 ## 🔗 Links
 
-[Website](https://mgram.biz/en?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=links) · [Bot @mgram](https://t.me/mgram?start=gh_p_en_links) · [News](https://t.me/mgram_channel) · [Chat](https://t.me/mgram_chat) · [Pricing](https://mgram.biz/en/pricing?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=links) · [Knowledge base](https://mgram.biz/docs?lang=en&utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=links) · [Bot catalog](https://mgram.biz/en/catalog?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=links)
+✉️ [support@mgram.biz](mailto:support@mgram.biz) · [Website](https://mgram.biz/en?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=links) · [Bot @mgram](https://t.me/mgram?start=gh_p_en_links) · [News](https://t.me/mgram_channel) · [Chat](https://t.me/mgram_chat) · [Pricing](https://mgram.biz/en/pricing?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=links) · [Knowledge base](https://mgram.biz/docs?lang=en&utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=links) · [Bot catalog](https://mgram.biz/en/catalog?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=links)
