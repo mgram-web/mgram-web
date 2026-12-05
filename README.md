@@ -2,7 +2,7 @@
   <a href="https://mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=banner"><img src="assets/banner.png" alt="MGRAM" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=top">mgram.biz</a> &nbsp;·&nbsp; <a href="https://t.me/mgram?start=gh_p_ru_top">@mgram</a> &nbsp;·&nbsp; <a href="https://t.me/mgram_channel">@mgram_channel</a> &nbsp;·&nbsp; <a href="https://api.mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=top">API</a> &nbsp;·&nbsp; <a href="https://github.com/mgram-web/mgram-web/blob/main/docs/README.en.md">English</a></p>
+<p align="center"><a href="https://mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=top">mgram.biz</a> &nbsp;·&nbsp; <a href="https://t.me/mgram?start=gh_p_ru_top">@mgram</a> &nbsp;·&nbsp; <a href="https://t.me/mgram_channel">@mgram_channel</a> &nbsp;·&nbsp; <a href="https://api.mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=top">API</a> &nbsp;·&nbsp; <a href="https://mgram-web.github.io/ru/">Открытый код</a> &nbsp;·&nbsp; <a href="https://github.com/mgram-web/mgram-web/blob/main/docs/README.en.md">English</a></p>
 
 **Рекламная сеть внутри Telegram.** Соединяем рекламодателей с аудиторией Telegram-ботов, групп и каналов: рекламодатели платят только за результат, владельцы площадок получают **70% от каждого размещения**.
 
