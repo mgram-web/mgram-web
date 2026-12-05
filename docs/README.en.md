@@ -15,6 +15,8 @@
 
 <a href="https://t.me/mgram?start=gh_p_en_adv">Launch a campaign →</a>
 
+Or from an AI assistant: MGRAM connects to Claude, ChatGPT and Cursor as an MCP server — [`mcp.mgram.biz/mcp`](https://github.com/mgram-web/mgram-sdk/tree/main/mcp).
+
 ### For owners of bots, groups and channels
 
 - **70%** of every ad in a bot or group, **60%** in a channel

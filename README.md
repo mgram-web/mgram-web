@@ -15,6 +15,8 @@
 
 <a href="https://t.me/mgram?start=gh_p_ru_adv">Запустить рекламу →</a>
 
+Или из ИИ-ассистента: MGRAM подключается к Claude, ChatGPT и Cursor как MCP-сервер — [`mcp.mgram.biz/mcp`](https://github.com/mgram-web/mgram-sdk/tree/main/mcp).
+
 ### Владельцам ботов, групп и каналов
 
 - **70%** от каждой рекламы в боте или группе, **60%** — в канале
