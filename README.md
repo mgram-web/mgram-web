@@ -39,8 +39,9 @@ await gate.show_ad(message)  # показ рекламы после полезн
 | | |
 |---|---|
 | Python | `pip install mgram-sdk` &nbsp;·&nbsp; [PyPI](https://pypi.org/project/mgram-sdk/) &nbsp;·&nbsp; [код](https://github.com/mgram-web/mgram-sdk) |
-| JavaScript / TypeScript | `npm i mgram-sdk` &nbsp;·&nbsp; [npm](https://www.npmjs.com/package/mgram-sdk) &nbsp;·&nbsp; grammY, Telegraf |
-| ИИ-ассистенты | `https://mcp.mgram.biz/mcp` &nbsp;·&nbsp; [MCP-сервер](https://github.com/mgram-web/mgram-sdk/tree/main/mcp) |
+| JavaScript / TypeScript | `npm i mgram-sdk` &nbsp;·&nbsp; [npm](https://www.npmjs.com/package/mgram-sdk) &nbsp;·&nbsp; [код](https://github.com/mgram-web/mgram-js) |
+| Go | `go get github.com/mgram-web/mgram-go` &nbsp;·&nbsp; [pkg.go.dev](https://pkg.go.dev/github.com/mgram-web/mgram-go) |
+| ИИ-ассистенты | `https://mcp.mgram.biz/mcp` &nbsp;·&nbsp; [MCP-сервер](https://github.com/mgram-web/mgram-mcp) |
 
 | Язык | Шаблон бота |
 |---|---|
