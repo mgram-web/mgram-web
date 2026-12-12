@@ -6,6 +6,8 @@
 
 **An ad network inside Telegram.** We connect advertisers with the audiences of Telegram bots, groups and channels: advertisers pay only for results, owners get **70% of every placement**.
 
+**Don't code?** Connect your bot by its token in @mgram and MGRAM does the rest: it finds advertisers, reviews the ads and shows them to your bot's users. You write no code and change nothing in the bot — [how it works](https://mgram.biz/en/blog/monetize-telegram-bot-without-code?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=nocode).
+
 ### For advertisers
 
 - **Broadcasts** — your post arrives as a regular message from a bot the person already uses
@@ -20,7 +22,7 @@ Or from an AI assistant: MGRAM connects to Claude, ChatGPT and Cursor as an MCP 
 ### For owners of bots, groups and channels
 
 - **70%** of every ad in a bot or group, **60%** in a channel
-- Force subscribe works **from the first user**
+- Force subscribe works **right after approval** — bots are accepted from 10 live users
 - No spam in the chat: a Reply Ad in a group is seen only by the member who wrote
 - You decide what runs: topics, manual approval
 
@@ -52,7 +54,7 @@ await gate.show_ad(message)  # an ad after a useful answer
 | Bahasa Indonesia | [monetisasi-bot-telegram](https://github.com/mgram-web/monetisasi-bot-telegram) |
 | Türkçe | [telegram-bot-para-kazanma](https://github.com/mgram-web/telegram-bot-para-kazanma) |
 
-[API](https://api.mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=dev) &nbsp;·&nbsp; [OpenAPI](https://mgram.biz/openapi.json) &nbsp;·&nbsp; [Node.js examples](https://mgram.biz/en/developers?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=dev)
+[API](https://api.mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=dev) &nbsp;·&nbsp; [OpenAPI](https://mgram.biz/openapi.json) &nbsp;·&nbsp; [Node.js examples](https://mgram.biz/en/developers?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=dev) &nbsp;·&nbsp; [API guide](https://mgram.biz/en/blog/telegram-bot-monetization-api?utm_source=github&utm_medium=mgram-web&utm_campaign=en&utm_content=apiguide)
 
 ---
 

@@ -6,6 +6,8 @@
 
 **Рекламная сеть внутри Telegram.** Соединяем рекламодателей с аудиторией Telegram-ботов, групп и каналов: рекламодатели платят только за результат, владельцы площадок получают **70% от каждого размещения**.
 
+**Не программируете?** Подключите бота по токену в @mgram, остальное MGRAM сделает сам: найдёт рекламодателей, проверит рекламу и покажет её пользователям бота. Код писать и что-то менять в боте не нужно — [как это работает](https://mgram.biz/blog/monetizaciya-telegram-bota-bez-koda?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=nocode).
+
 ### Рекламодателям
 
 - **Рассылки** — пост приходит обычным сообщением от бота, которым человек уже пользуется
@@ -20,7 +22,7 @@
 ### Владельцам ботов, групп и каналов
 
 - **70%** от каждой рекламы в боте или группе, **60%** — в канале
-- Обязательная подписка работает **с первого пользователя**
+- Обязательная подписка работает **сразу после проверки** — ботов принимаем от 10 живых пользователей
 - Реклама не засоряет чат: показ в группе видит только написавший
 - Вы решаете, что пускать: темы, ручное одобрение заказов
 
@@ -52,7 +54,7 @@ await gate.show_ad(message)  # показ рекламы после полезн
 | Bahasa Indonesia | [monetisasi-bot-telegram](https://github.com/mgram-web/monetisasi-bot-telegram) |
 | Türkçe | [telegram-bot-para-kazanma](https://github.com/mgram-web/telegram-bot-para-kazanma) |
 
-[API](https://api.mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=dev) &nbsp;·&nbsp; [OpenAPI](https://mgram.biz/openapi.json) &nbsp;·&nbsp; [Примеры на Node.js](https://mgram.biz/en/developers?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=dev)
+[API](https://api.mgram.biz/?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=dev) &nbsp;·&nbsp; [OpenAPI](https://mgram.biz/openapi.json) &nbsp;·&nbsp; [Примеры на Node.js](https://mgram.biz/en/developers?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=dev) &nbsp;·&nbsp; [Статья об API](https://mgram.biz/blog/api-monetizacii-telegram-bota?utm_source=github&utm_medium=mgram-web&utm_campaign=ru&utm_content=apiguide)
 
 ---
 
